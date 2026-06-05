@@ -1,10 +1,5 @@
 version: '3.8'
 
-networks:
-  fixed-lan:
-    external: true
-    name: fixed-lan
-
 services:
   iconlib:
     container_name: iconlib
@@ -20,6 +15,3 @@ services:
       - ./data:/app/data
       - ./iconlib.db:/app/iconlib.db
       - ./icons:/app/icons
-    networks:
-      fixed-lan:
-        ipv4_address: 172.19.0.5
