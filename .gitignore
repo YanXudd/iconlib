@@ -1,0 +1,21 @@
+# 环境变量（包含密码）
+.env
+
+# 数据库
+iconlib.db
+
+# 用户上传的图标
+icons/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统文件
+.DS_Store
+*.log
+
+# 备份
+*.tar.gz
+*.bak
